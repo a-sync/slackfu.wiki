@@ -15,8 +15,6 @@ Comma-separated list of channel names or IDs where the file will be shared.
 `C` - Channel (Public) eg. C12345678  
 `G` - Group (Private Channel) eg. G12345678
 
-![recipient-types](https://user-images.githubusercontent.com/14183614/34314963-3f4b2de8-e77a-11e7-8c90-4bd750d37c25.jpg)
-
 ## Config script to set option defaults (run from slackfu root)
 ```bash
 read -p "Enter authentication token: " TMPVAR && sed -i "3s|.*|SLACK_AUTH_TOKEN=\"$TMPVAR\"|" slackfu
