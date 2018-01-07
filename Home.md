@@ -6,8 +6,8 @@ To get started quickly you can [create a legacy token](https://api.slack.com/cus
 
 **More details about how to create OAuth 2.0 tokens can be found in the Slack API documentation here: https://api.slack.com/docs/oauth**
 
-## Recipients option (-r) format
-Comma-separated list of channel names or IDs where the file will be shared.
+## Recipients (-r) option format
+> Comma-separated list of channel names or IDs where the file will be shared.
 
 **Slack's channel-like IDs**:  
 `U` - User / member ID (shared in the users own IM) eg. U12345678  
