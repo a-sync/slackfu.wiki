@@ -10,7 +10,7 @@ To get started quickly you can [create a legacy token](https://api.slack.com/cus
 Comma-separated list of channel names or IDs where the file will be shared.
 
 **Slack's channel-like IDs**:  
-`U` - User / member ID (message via slackbot IM) eg. U12345678  
+`U` - User / member ID (shared in the users own IM) eg. U12345678  
 `D` - Direct Message (IM, MPDM(Multi-Party Direct Message)) eg. D12345678  
 `C` - Channel (Public) eg. C12345678  
 `G` - Group (Private Channel) eg. G12345678
