@@ -4,7 +4,7 @@ The [files.upload](https://api.slack.com/methods/files.upload) API method used b
 
 To get started quickly you can [create a legacy token](https://api.slack.com/custom-integrations/legacy-tokens/) for testing and development, or [create a bot user](https://my.slack.com/services/new/bot) and use [it's token](https://user-images.githubusercontent.com/14183614/34645926-8a6a812a-f35a-11e7-9377-cc4aeefdc02e.png).
 
-**More details about how to create tokens can be found in the [Slack API documentation].(https://api.slack.com/docs/oauth)**
+**More details about how to create tokens can be found in the [Slack API documentation](https://api.slack.com/docs/oauth)**.
 
 ## Recipients (-r) option format
 > Comma-separated list of channel names or IDs where the file will be shared.
